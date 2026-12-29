@@ -1,11 +1,11 @@
-# SmartDonation
+# *SmartDonation*
 A web-based donation management system connecting donors with NGOs.
 
-#Project Description
+## *Project Description*
 
 SmartDonation is a web-based platform designed to connect donors with NGOs. It helps donors contribute to different social causes, making the donation process easier and more organized.
 
-Features
+## *Features*
 
 User registration and login
 
@@ -19,7 +19,7 @@ Display of NGO requirements
 
 Donation management
 
-Donation Categories
+## *Donation Categories*
 
 Food
 
@@ -31,7 +31,7 @@ Medical Assistance
 
 Old Age Care
 
-Technologies Used
+## *Technologies Used*
 
 HTML5
 
@@ -51,11 +51,11 @@ JDBC
 
 MySQL
 
-Tools Used
+## *Tools Used*
 
 Apache NetBeans
 Apache Tomcat
 
-Purpose
+## *Purpose*
 
 This project was developed to understand web development, Java programming, database connectivity and the role of technology in supporting social causes.
