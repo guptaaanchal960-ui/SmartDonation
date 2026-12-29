@@ -1,7 +1,7 @@
 # SmartDonation
 A web-based donation management system connecting donors with NGOs.
 
-Project Description
+#Project Description
 
 SmartDonation is a web-based platform designed to connect donors with NGOs. It helps donors contribute to different social causes, making the donation process easier and more organized.
 
